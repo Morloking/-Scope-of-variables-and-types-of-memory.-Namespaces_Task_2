@@ -21,13 +21,12 @@ namespace calc_div {
     }
 }
 
-int main()
-{
+int main() {
     setlocale(LC_ALL, "RUSSIAN");
     int x = 6, y = 9;
     std::cout << "x = " << x << ", y = " << y << "\n";
-    std::cout << "Ñëîæåíèå: " << calc_plus::calc(x, y) << "\n";
-    std::cout << "Âû÷èòàíèå: " << calc_minus::calc(x, y) << "\n";
-    std::cout << "Óìíîæåíèå: " << calc_multi::calc(x, y) << "\n";
-    std::cout << "Äåëåíèå: " << calc_div::calc(x, y) << "\n";
+    std::cout << "Ð¡Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ: " << calc_plus::calc(x, y) << "\n";
+    std::cout << "Ð’Ñ‹Ñ‡Ð¸Ñ‚Ð°Ð½Ð¸Ðµ: " << calc_minus::calc(x, y) << "\n";
+    std::cout << "Ð£Ð¼Ð½Ð¾Ð¶ÐµÐ½Ð¸Ðµ: " << calc_multi::calc(x, y) << "\n";
+    std::cout << "Ð”ÐµÐ»ÐµÐ½Ð¸Ðµ: " << calc_div::calc(x, y) << "\n";
 }
